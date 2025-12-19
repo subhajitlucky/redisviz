@@ -1,0 +1,235 @@
+{
+  "projectName": "Redis Visualizer",
+  "description": "A complete, interactive visual learning platform that explains Redis from fundamentals to internals. Covers data structures, command execution, memory management, persistence, replication, clustering, and performance through accurate simulations and visualizations. This site is complete and fully functional from day one.",
+  "creativeFreedom": {
+    "design": "FULL",
+    "guidelines": [
+      "Choose your own color palette, typography, and layout",
+      "Design should feel fast, systems-oriented, and technical",
+      "Use diagrams, timelines, and animations to show data flow",
+      "Avoid placeholder sections or 'coming soon' banners"
+    ]
+  },
+  "techStack": {
+    "framework": "React",
+    "bundler": "Vite",
+    "styling": "TailwindCSS (shadcn) or CSS Modules (your choice)",
+    "routing": "react-router-dom",
+    "stateManagement": "React hooks or lightweight store",
+    "theme": {
+      "supportsDarkMode": true,
+      "persistPreference": "localStorage"
+    }
+  },
+  "siteGoals": [
+    "Build intuition for Redis as an in-memory data engine",
+    "Show exactly how Redis executes commands",
+    "Visualize memory, eviction, and persistence mechanisms",
+    "Explain replication, failover, and clustering clearly"
+  ],
+  "pages": {
+    "home": {
+      "path": "/",
+      "requiredElements": [
+        "clear explanation of Redis",
+        "high-level architecture diagram",
+        "navigation to all Redis subsystems"
+      ],
+      "hero": {
+        "title": "Redis Visualizer",
+        "subtitle": "Understand Redis internals, data structures, memory, and scaling — visually."
+      }
+    },
+    "topics": [
+      {
+        "name": "Redis Architecture",
+        "path": "/architecture",
+        "covers": [
+          "single-threaded event loop",
+          "client connections",
+          "command pipeline"
+        ]
+      },
+      {
+        "name": "Redis Data Structures",
+        "path": "/data-structures",
+        "covers": [
+          "Strings",
+          "Lists",
+          "Sets",
+          "Sorted Sets",
+          "Hashes",
+          "Streams"
+        ],
+        "visuals": [
+          "key-to-structure mapping",
+          "internal encodings (ziplist, listpack, intset)"
+        ]
+      },
+      {
+        "name": "Command Execution",
+        "path": "/execution",
+        "covers": [
+          "request parsing",
+          "atomic execution",
+          "response writing"
+        ],
+        "visuals": [
+          "command queue timeline",
+          "event loop animation"
+        ]
+      },
+      {
+        "name": "Memory Management",
+        "path": "/memory",
+        "covers": [
+          "object allocation",
+          "memory overhead",
+          "LRU / LFU eviction",
+          "maxmemory behavior"
+        ],
+        "visuals": [
+          "memory block layout",
+          "eviction decision flow"
+        ]
+      },
+      {
+        "name": "Persistence",
+        "path": "/persistence",
+        "covers": [
+          "RDB snapshots",
+          "AOF logging",
+          "AOF rewrite",
+          "crash recovery"
+        ],
+        "visuals": [
+          "snapshot timeline",
+          "append-only log growth",
+          "restart recovery steps"
+        ]
+      },
+      {
+        "name": "Replication",
+        "path": "/replication",
+        "covers": [
+          "master-replica sync",
+          "full vs partial resync",
+          "replication backlog"
+        ],
+        "visuals": [
+          "replication handshake",
+          "data propagation flow"
+        ]
+      },
+      {
+        "name": "High Availability (Sentinel)",
+        "path": "/sentinel",
+        "covers": [
+          "sentinel monitoring",
+          "quorum",
+          "automatic failover"
+        ],
+        "visuals": [
+          "sentinel decision tree",
+          "failover timeline"
+        ]
+      },
+      {
+        "name": "Redis Cluster",
+        "path": "/cluster",
+        "covers": [
+          "hash slots",
+          "sharding",
+          "resharding",
+          "node gossip"
+        ],
+        "visuals": [
+          "slot distribution map",
+          "reshard animation"
+        ]
+      },
+      {
+        "name": "Performance Characteristics",
+        "path": "/performance",
+        "covers": [
+          "O(1) operations",
+          "latency sources",
+          "pipelining",
+          "blocking commands"
+        ],
+        "visuals": [
+          "latency timeline",
+          "throughput comparison"
+        ]
+      },
+      {
+        "name": "Redis Use Cases",
+        "path": "/use-cases",
+        "covers": [
+          "caching",
+          "sessions",
+          "rate limiting",
+          "pub/sub",
+          "leaderboards"
+        ],
+        "visuals": [
+          "application + Redis interaction diagrams"
+        ]
+      }
+    ]
+  },
+  "visualizers": {
+    "commandSimulator": {
+      "description": "Simulate Redis command execution step-by-step.",
+      "features": [
+        "enqueue command",
+        "execute atomically",
+        "update data structure",
+        "render response"
+      ]
+    },
+    "memorySimulator": {
+      "description": "Visualize memory allocation and eviction behavior.",
+      "features": [
+        "adjust maxmemory",
+        "trigger eviction",
+        "compare LRU vs LFU"
+      ]
+    },
+    "replicationSimulator": {
+      "description": "Simulate master-replica replication and failover.",
+      "features": [
+        "disconnect replica",
+        "force resync",
+        "observe lag"
+      ]
+    },
+    "clusterSimulator": {
+      "description": "Visualize key distribution across cluster slots.",
+      "features": [
+        "add/remove nodes",
+        "reshard slots",
+        "track key movement"
+      ]
+    }
+  },
+  "components": {
+    "Navbar": ["links", "themeToggle"],
+    "TopicCard": ["title", "summary"],
+    "DiagramCanvas": ["nodes", "edges", "stepControl"],
+    "Timeline": ["events", "playPause"],
+    "KeyValueInspector": ["key", "value", "encoding"]
+  },
+  "accessibility": {
+    "keyboardNavigation": true,
+    "ariaLabels": true,
+    "prefersReducedMotion": true
+  },
+  "qualityBar": {
+    "noPlaceholders": true,
+    "noComingSoon": true,
+    "accurateRedisModel": true,
+    "visualLearningFirst": true
+  },
+  "finalInstruction": "Build Redis as a complete, finished educational product. Every topic must be explorable visually. No placeholders, no 'coming soon', no empty sections."
+}

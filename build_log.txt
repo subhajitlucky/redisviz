@@ -1,0 +1,21 @@
+
+> redisviz@0.0.0 build
+> tsc -b && vite build
+
+vite v7.3.0 building client environment for production...
+transforming...
+✓ 9 modules transformed.
+✗ Build failed in 209ms
+error during build:
+[@tailwindcss/vite:generate:build] Cannot apply unknown utility class `font-inter`
+file: /home/subhajitlucky/project/redisviz/src/index.css
+    at onInvalidCandidate (file:///home/subhajitlucky/project/redisviz/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:1511)
+    at Ce (file:///home/subhajitlucky/project/redisviz/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:16:36652)
+    at file:///home/subhajitlucky/project/redisviz/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:355
+    at br (file:///home/subhajitlucky/project/redisviz/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1718)
+    at I (file:///home/subhajitlucky/project/redisviz/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1377)
+    at Ae (file:///home/subhajitlucky/project/redisviz/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:172)
+    at Wi (file:///home/subhajitlucky/project/redisviz/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:294)
+    at async Za (file:///home/subhajitlucky/project/redisviz/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:631)
+    at async rf (file:///home/subhajitlucky/project/redisviz/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:1406)
+    at async lu (file:///home/subhajitlucky/project/redisviz/node_modules/@tailwindcss/node/dist/index.mjs:10:3458)

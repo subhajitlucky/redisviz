@@ -4,6 +4,7 @@ import { BrowserRouter } from 'react-router-dom'
 import App from '@/App'
 import './index.css'
 import { ThemeProvider } from '@/context/ThemeContext'
+import { Analytics } from '@vercel/analytics/react' 
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
@@ -12,5 +13,6 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
         <App />
       </BrowserRouter>
     </ThemeProvider>
+    <Analytics />
   </React.StrictMode>,
 )
